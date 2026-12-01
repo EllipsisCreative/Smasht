@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu | smasht. Rondebosch</title>
+<meta name="description" content="The full Smasht menu: smash burgers at 54 Belvedere Road, Rondebosch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..900,100&family=Instrument+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Wave transition: three curved layers sweep over the page -->
+<div class="wipe" aria-hidden="true">
+  <div class="wipe__layer wipe__layer--a"></div>
+  <div class="wipe__layer wipe__layer--b"></div>
+  <div class="wipe__layer wipe__layer--c"><span class="wipe__word">smasht.</span></div>
+</div>
+
+<header class="top">
+  <a class="logo" href="index.html" data-wipe>smasht<span>.</span></a>
+  <div class="top__actions">
+    <a class="pill pill--yellow" href="https://menu.ordabee.com/clients/smasht-cape-town/menu" target="_blank" rel="noopener">Order</a>
+    <button class="pill pill--menu" type="button" aria-expanded="false" aria-controls="nav-card">
+      <span class="pill__label">Menu</span>
+      <span class="burger-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+  </div>
+  <nav class="nav-card" id="nav-card" aria-label="Main">
+    <a href="index.html" data-wipe>Home</a>
+    <a href="#main" data-wipe aria-current="page">Food menu</a>
+    <a href="index.html#burgers" data-wipe>The burgers</a>
+    <a href="index.html#lane" data-wipe>On the lane</a>
+    <a href="index.html#visit" data-wipe>Visit us</a>
+    <p class="nav-card__foot">54 Belvedere Rd &middot; Rondebosch</p>
+  </nav>
+  <div class="nav-dim" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+  <section class="menu-hero">
+    <p class="tag">Smasht &middot; Food menu</p>
+    <h1>The <em>menu.</em></h1>
+    <p>Everything we make, in one place. See something you like? Order online, or come through to 54 Belvedere Road.</p>
+  </section>
+
+  <nav class="menu-jump" aria-label="Menu sections">
+    <a class="btn btn--line" href="#menu-burgers">Burgers</a>
+    <a class="btn btn--line" href="#menu-sides">Sides</a>
+    <a class="btn btn--line" href="#menu-extras">Extras</a>
+    <a class="btn btn--line" href="#menu-drinks">Drinks</a>
+    <a class="btn btn--line" href="#menu-shakes">Shakes</a>
+    <a class="btn btn--yellow" href="https://menu.ordabee.com/clients/smasht-cape-town/menu" target="_blank" rel="noopener">Order online</a>
+  </nav>
+
+  <!-- Items and prices from Smasht's printed menu (New Smasht Menu - A1.pdf). Confirm prices with Smasht. -->
+  <section class="menu-group" id="menu-burgers">
+    <h2 class="big">Smash<br><em>burgers.</em></h2>
+    <div>
+      <article class="dish">
+        <img src="https://arachne-delivast-public.s3.us-east-2.amazonaws.com/smasht/Smasht+Burger+1.webp" alt="The Classic" loading="lazy" decoding="async">
+        <div>
+          <div class="dish__top"><h3>The Classic</h3><span class="dish__price">R90</span></div>
+          <p>Two 80g smashed beef patties in a toasted brioche bun with cheese, onion, pickle, mustard and ketchup.</p>
+        </div>
+      </article>
+      <article class="dish">
+        <img src="https://arachne-delivast-public.s3.us-east-2.amazonaws.com/smasht/Smasht+Burger+2.webp" alt="The Chilli Cheese" loading="lazy" decoding="async">
+        <div>
+          <div class="dish__top"><h3>The Chilli Cheese</h3><span class="dish__price">R90</span></div>
+          <p>Two 80g smashed beef patties in a toasted brioche bun with cheese, spicy sauce and jalapeños.</p>
+        </div>
+      </article>
+      <article class="dish dish--plain">
+        <div>
+          <div class="dish__top"><h3>The Junior Smash</h3><span class="dish__soon">Coming soon</span></div>
+        </div>
+      </article>
+      <article class="dish dish--plain">
+        <div>
+          <div class="dish__top"><h3>The Limited Edition Smasht</h3><span class="dish__soon">Coming soon</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="menu-group" id="menu-sides">
+    <h2 class="big">Sides.</h2>
+    <div>
+      <article class="dish dish--plain">
+        <div>
+          <div class="dish__top"><h3>Fries</h3><span class="dish__price">R20</span></div>
+        </div>
+      </article>
+      <div class="dish-pair">
+        <article class="dish dish--feature">
+          <div>
+            <div class="dish__top"><h3>Loaded Fries</h3><span class="dish__price">R50</span></div>
+            <p>A bed of fries topped with cheese, spicy sauce and jalapeños.</p>
+          </div>
+        </article>
+        <article class="dish dish--feature">
+          <div>
+            <div class="dish__top"><h3>Smasht Fries</h3><span class="dish__price">R70</span></div>
+            <p>A bed of fries topped with a smashed patty, cheese, spicy sauce and jalapeños.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-group" id="menu-extras">
+    <h2 class="big">Extras.</h2>
+    <div>
+      <p class="menu-group__note">Add any of these to your burger or fries.</p>
+      <article class="dish dish--plain">
+        <div>
+          <div class="dish__top"><h3>Jalapeños, diced onion or pickles</h3><span class="dish__price">R5</span></div>
+        </div>
+      </article>
+      <article class="dish dish--plain">
+        <div>
+          <div class="dish__top"><h3>Cheese</h3><span class="dish__price">R10</span></div>
+        </div>
+      </article>
+      <article class="dish dish--plain">
+        <div>
+          <div class="dish__top"><h3>Patty</h3><span class="dish__price">R30</span></div>
+        </div>
+      </article>
+      <article class="dish dish--plain">
+        <div>
+          <div class="dish__top"><h3>Sauce</h3><span class="dish__price">R15</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="menu-group" id="menu-drinks">
+    <h2 class="big">Drinks.</h2>
+    <div>
+      <article class="dish dish--plain">
+        <div>
+          <div class="dish__top"><h3>Water</h3><span class="dish__price">R15</span></div>
+        </div>
+      </article>
+      <article class="dish dish--plain">
+        <div>
+          <div class="dish__top"><h3>Soft drinks</h3><span class="dish__price">R20</span></div>
+        </div>
+      </article>
+      <article class="dish dish--plain">
+        <div>
+          <div class="dish__top"><h3>Little Lemons</h3><span class="dish__price">R45</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="menu-group" id="menu-shakes">
+    <h2 class="big"><em>Shakes.</em></h2>
+    <div>
+      <article class="dish dish--plain">
+        <div>
+          <div class="dish__top"><h3>Chocolate</h3><span class="dish__price">R60</span></div>
+        </div>
+      </article>
+      <article class="dish dish--plain">
+        <div>
+          <div class="dish__top"><h3>Strawberry</h3><span class="dish__price">R60</span></div>
+        </div>
+      </article>
+      <article class="dish dish--plain">
+        <div>
+          <div class="dish__top"><h3>Vanilla</h3><span class="dish__price">R60</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <div class="menu-order">
+    <a class="btn btn--yellow" href="https://menu.ordabee.com/clients/smasht-cape-town/menu" target="_blank" rel="noopener">Order online</a>
+    <a class="btn btn--line" href="index.html#visit" data-wipe>Find us</a>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot__row">
+    <div class="foot__social">
+      <a href="https://www.instagram.com/smashtburgers" target="_blank" rel="noopener" aria-label="Smasht on Instagram"><svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></svg><span>@smashtburgers</span></a>
+      <a href="https://www.tiktok.com/@smashtburgers" target="_blank" rel="noopener" aria-label="Smasht on TikTok"><svg class="social-icon" viewBox="0 0 455 512.098" aria-hidden="true" focusable="false"><path fill="currentColor" d="M321.331.011h-81.882v347.887c0 45.59-32.751 74.918-72.582 74.918-39.832 0-75.238-29.327-75.238-74.918 0-52.673 41.165-80.485 96.044-74.727v-88.153c-7.966-1.333-15.932-1.77-22.576-1.77C75.249 183.248 0 255.393 0 344.794c0 94.722 74.353 167.304 165.534 167.304 80.112 0 165.097-58.868 165.097-169.96V161.109c35.406 35.406 78.341 46.476 124.369 46.476V126.14C398.35 122.151 335.494 84.975 321.331 0v.011z"/></svg><span>@smashtburgers</span></a>
+    </div>
+    <p class="foot__small">&copy; <span data-year></span> Smasht &middot; Website by Ellipsis Creative</p>
+  </div>
+  <p class="foot__giant" aria-hidden="true">smasht<span>.</span></p>
+</footer>
+
+<script src="site.js?v=9"></script>
+</body>
+</html>
